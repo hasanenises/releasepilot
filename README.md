@@ -27,3 +27,7 @@ Reports highlight potential issues for review; they are not a security audit or 
 ## Türkçe
 
 `index.html` dosyasını aç, proje klasörünü seç ve raporunu indir. Uygulama dosyalarını değiştirmez veya internete yüklemez.
+
+## Technologies
+
+HTML, CSS, JavaScript, Node.js.
